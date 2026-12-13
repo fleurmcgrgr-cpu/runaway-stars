@@ -1,0 +1,30 @@
+label,hip,hd,spect,Vmag,dist_pc,pmra,pmdec,peculiar_tangential_kms,gal_l,gal_b,con,status
+HD 41534,28756.0,41534.0,B2V,5.65,308.64,-15.62,120.75,169.26,238.43,-23.36,Col,already known runaway
+AE Aur (HD 34078),24575.0,34078.0,O9.5Vvar,5.99,574.71,-4.05,43.22,133.32,172.08,-2.26,Aur,already known runaway
+HD 0,11396.0,,B2,9.04,204.92,118.61,-34.2,106.89,140.13,-14.7,And,unreliable (too faint for its type)
+HD 181409,94934.0,181409.0,B2IV,6.6,680.27,-13.43,-34.16,106.25,65.8,9.3,Lyr,candidate - not confirmed
+HD 0,19218.0,,O8,10.52,125.47,161.45,37.34,90.26,230.7,-47.43,Eri,unreliable (too faint for its type)
+HD 30112,22061.0,30112.0,B2.5V,7.22,335.57,-44.89,-29.28,86.54,196.66,-27.57,Ori,unreliable (too faint for its type)
+HD 165955,89007.0,165955.0,B2II/III,9.19,625.0,26.37,-4.61,76.5,357.41,-7.43,Sgr,unreliable (too faint for its type)
+HD 0,3678.0,,B0,11.77,471.7,-23.31,-2.53,65.59,118.86,-74.71,Cet,unreliable (too faint for its type)
+HD 78584,45563.0,78584.0,B3,8.17,598.8,15.28,5.86,54.88,133.22,33.12,Cam,candidate - not confirmed
+HD 0,45880.0,,B2,11.93,265.96,-10.15,-50.14,54.54,130.67,31.95,Cam,unreliable (too faint for its type)
+μ Col,27204.0,38666.0,B1IV/V,5.18,408.16,3.01,-22.62,54.41,237.29,-27.1,Col,already known runaway
+HD 0,74368.0,,B0,8.83,75.53,-153.96,98.81,53.66,98.92,48.2,Dra,unreliable (too faint for its type)
+HD 43112,29678.0,43112.0,B1V,5.91,366.3,24.21,10.65,52.71,196.49,-1.55,Ori,candidate - not confirmed
+HD 180183,94899.0,180183.0,B3Vn,6.81,284.9,-29.92,-16.79,47.91,340.9,-25.94,Tel,unreliable (too faint for its type)
+53 Ari,14514.0,19374.0,B1.5V,6.13,255.1,-23.54,9.3,44.26,162.98,-34.21,Ari,already known runaway
+HD 44506,30143.0,44506.0,B3V,5.55,595.24,0.42,19.94,41.28,241.63,-20.78,Col,candidate - not confirmed
+HD 0,86593.0,,B2,10.2,515.46,7.72,8.64,38.78,7.81,5.8,Oph,unreliable (too faint for its type)
+HD 167806,89902.0,167806.0,B2V,6.99,314.47,26.06,-4.22,38.43,334.82,-19.54,Pav,unreliable (too faint for its type)
+Naos (ζ Pup),39429.0,66811.0,O5IAf,2.21,332.23,-30.82,16.77,38.04,255.98,-4.71,Pup,already known runaway
+HD 19822,14969.0,19822.0,B2IV+...,7.84,115.61,86.3,-19.87,37.93,147.96,-11.6,Per,unreliable (too faint for its type)
+HD 21856,16518.0,21856.0,B1V,5.91,675.68,-6.72,3.66,37.39,156.32,-16.75,Per,candidate - not confirmed
+HD 215733,112482.0,215733.0,B1II,7.34,609.76,-4.26,-16.06,37.13,85.16,-36.35,Peg,candidate - not confirmed
+HD 42259,29201.0,42259.0,B0V,8.55,555.56,-6.56,11.92,35.92,212.7,-11.62,Mon,unreliable (too faint for its type)
+λ Cep,109556.0,210839.0,O6e,5.05,606.06,-7.22,-11.06,33.79,103.83,2.61,Cep,already known runaway
+HD 177989,93934.0,177989.0,B2II,9.34,653.59,7.78,4.51,33.77,17.81,-11.88,Sgr,unreliable (too faint for its type)
+HD 195965,101350.0,195965.0,B0V,6.98,518.13,-8.8,5.76,32.12,85.71,5.0,Cyg,candidate - not confirmed
+HD 0,118192.0,,B2,10.54,290.7,27.88,7.74,32.05,117.56,3.6,Cas,unreliable (too faint for its type)
+HD 135485,74680.0,135485.0,B3V,8.16,252.53,-0.37,-33.19,31.75,347.31,35.46,Lib,unreliable (too faint for its type)
+HD 0,10974.0,,B2,9.55,436.68,16.61,-11.91,31.46,131.19,6.66,Cas,unreliable (too faint for its type)
